@@ -2,7 +2,7 @@
 <br>
 A Product manager and open source design advocate
 <br>
-I'm building on BoooniqOSC, an open source community for non coders.
+I'm building BoooniqOSC, an open source community for non coders.
 <br>
 I'm currently learning Java and exploring software development.
 <br>
