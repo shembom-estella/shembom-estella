@@ -1,6 +1,6 @@
 👋🏽 Hi Estella here! 
 <br>
-**A Product Manager and Open Source Design Advocate**
+A Product Manager and Open Source Design Advocate
 <br>
 I'm currently working on BoooniqOSC, an open-source community for non-coders.
 <br>
