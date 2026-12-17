@@ -1,6 +1,6 @@
 Hi Estella here!
 
-**A Product Manager and Open source design advocate**
+A Product Manager and Open source design advocate
 
 I'm currently working on BoooniqOSC, an open-source community for non-coders, while learning Java and exploring software development.
 
