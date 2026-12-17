@@ -1,5 +1,6 @@
-## Hi there, I'm Estella 👋🏽
+## Hi Estella here!
 
+Hi Estella here!
 **Product Manager | Open Source Design Advocate**
 
 I'm currently working on BoooniqOSC, an open-source community for non-coders, while learning Java and exploring software development.
@@ -8,4 +9,4 @@ I'd love to collaborate on open-source projects across product design and softwa
 
 Feel free to ask me about product design, UX research, product management, design systems, Penpot and open-source design.
 
-⚡ Fun fact: I'm terrified of flying cockroaches.
+Fun fact: I'm terrified of flying cockroaches.
